@@ -2,7 +2,7 @@
 
 As of version 0.0.6b, it is much easier to create custom image sets (like the default one that has Smash Ultimate Full Art portraits) to customize your Smash Scoreboard experience even further. This page details how to lay out your image set folder, what to put in it, and naming conventions.
 
-**NOTE - Before starting, please check out this ~~link~~ in case the image set you wanted to make is supported out of the box by Smash Scoreboard. If so, download links to these sets can be found on that page. Once downloaded and extracted, skip to step (XXX) of this tutorial to learn how to install them.**
+**NOTE - Before starting, please check out this ~~link~~ **(Not available yet, currently all the official character sets are in the newest release of the project already!)** in case the image set you wanted to make is supported out of the box by Smash Scoreboard. If so, download links to these sets can be found on that page. Once downloaded and extracted, skip to <a href="https://github.com/PSMusicalRoc/SmashScoreboard/wiki/Creating-New-Image-Sets/_edit#step-4-placing-the-project-folder-into-the-correct-location">step 4</a> of this tutorial to learn how to install them.**
 
 ---
 
