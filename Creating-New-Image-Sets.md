@@ -1,4 +1,4 @@
-# Creating Custom Images Sets
+# Creating Custom Image Sets
 
 As of version 0.0.6b, it is much easier to create custom image sets (like the default one that has Smash Ultimate Full Art portraits) to customize your Smash Scoreboard experience even further. This page details how to lay out your image set folder, what to put in it, and naming conventions.
 
@@ -12,7 +12,7 @@ The very first step is to get everything set up. This includes making a Project 
 
 First, create a folder. Anywhere will do for now, but to simplify things, I'll be putting it in the `res/ImageCache` folder, where it will later be installed. You can call this folder whatever you want, but I would be as descriptive as possible, as this name will be the one you'll pick from the Smash Scoreboard Menu when you turn on the program. Here's mine:
 
-![]("https://github.com/PSMusicalRoc/SmashScoreboard/tree/master/wikiImages/customSets/initFolder.PNG")
+![](https://github.com/PSMusicalRoc/SmashScoreboard/blob/master/wikiImages/customSets/initFolder.PNG)
 
 You don't have to have anything inside this folder yet. Just keep in mind that this is the root directory of the image set.
 
@@ -24,13 +24,13 @@ I also would recommend having the images you want to include in the set at the r
 
 The next step is to begin creating the Character Folders. What these do is hold the image files so that the program can load them at startup. These folders are basically represented by the headers in Smash Scoreboard:
 
-![]("https://github.com/PSMusicalRoc/SmashScoreboard/tree/master/wikiImages/customSets/headers.PNG")
+![](https://github.com/PSMusicalRoc/SmashScoreboard/blob/master/wikiImages/customSets/headers.png)
 
 Yeah, those ones.
 
 For this particular tutorial, I'll be implementing Donkey Kong into the Melee set. Here I've created a folder called `Donkey Kong`:
 
-![]("https://github.com/PSMusicalRoc/SmashScoreboard/tree/master/wikiImages/customSets/creatingFolders.PNG")
+![](https://github.com/PSMusicalRoc/SmashScoreboard/blob/master/wikiImages/customSets/creatingFolders.PNG)
 
 Keep in mind what that folder is called. You'll need that particular string for the next steps. For me, that string is `Donkey Kong`.
 
@@ -49,7 +49,7 @@ A few things to note about this step:
 
 Here's what my images and character folder look like:
 
-![]("https://github.com/PSMusicalRoc/SmashScoreboard/tree/master/wikiImages/customSets/monkyFolder.PNG")
+![](https://github.com/PSMusicalRoc/SmashScoreboard/blob/master/wikiImages/customSets/monkyFolder.PNG)
 
 Now I need to put them in order. I want them to go:
 
@@ -87,7 +87,7 @@ Let's walk through this together:
 
 By now, our directory looks something like this:
 
-![]("https://github.com/PSMusicalRoc/SmashScoreboard/tree/master/readmeImages/customSets/finishedMonkyFolder.PNG")
+![](https://github.com/PSMusicalRoc/SmashScoreboard/blob/master/wikiImages/customSets/finishedMonkyFolder.PNG)
 
 ### Last Image Moving Step
 
@@ -99,7 +99,7 @@ The last thing we need to do is to move all these image files into the Character
 
 The final thing we have to do before we test this project is to move it into the `res/ImageCache/` folder inside Smash Scoreboard. If you remember, mine is already there, so I don't need to worry about it. However, if your project is NOT in that directory, please put it there now. Here's a picture of my `res/ImageCache/` directory with my project in it:
 
-![]("https://github.com/PSMusicalRoc/SmashScoreboard/tree/master/readmeImages/customSets/finishedImageCache.PNG")
+![](https://github.com/PSMusicalRoc/SmashScoreboard/blob/master/wikiImages/customSets/finishedImageCache.PNG)
 
 All we need to do now is to load up our set and see if it worked!
 
@@ -109,8 +109,8 @@ All we need to do now is to load up our set and see if it worked!
 
 Turn on Smash Scoreboard and load in your image set. When it finished initializing your image set, you should see your newly added character(s)!
 
-![]("https://github.com/PSMusicalRoc/SmashScoreboard/tree/master/readmeImages/customSets/loadingScreen.PNG")
+![](https://github.com/PSMusicalRoc/SmashScoreboard/blob/master/wikiImages/customSets/loadingScreen.PNG)
 
 **SUCCESS!**
 
-![]("https://github.com/PSMusicalRoc/SmashScoreboard/tree/master/readmeImages/customSets/success.PNG")
+![](https://github.com/PSMusicalRoc/SmashScoreboard/blob/master/wikiImages/customSets/success.PNG)
